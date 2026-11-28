@@ -1,0 +1,30 @@
+# Entorno virtual de Python
+.venv/
+venv/
+env/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Caché y artefactos de pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Artefactos y reportes de Playwright (traces, videos, screenshots)
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Configuración local de PyCharm / JetBrains
+.idea/*
+
+# Variables de entorno y archivos del sistema (Windows)
+.env
+Thumbs.db
+desktop.ini
